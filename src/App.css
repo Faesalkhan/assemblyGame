@@ -1,0 +1,171 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    height: 250px;
+    width: 500px;
+    margin: 0 auto;
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+ }
+ .pad{
+    background-color: lightgray;
+    width: 100px;
+    height: 100px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 2px solid white;
+    opacity: 0.3;
+ }
+ .on{
+    opacity: 1;
+ }
+
+ .flex{
+   width: 550px;
+   height: 150px;
+   margin: 20px auto;
+   flex-wrap: wrap;
+   display: flex;
+   justify-content: center;
+button{
+      width: 40px;
+      height: 40px;
+      margin: 3px;
+      background-color: yellow;
+      border: 1px solid grey;
+      font-weight: 600;
+   }
+   button.correct{
+      background-color: green;
+      color: white;
+     
+   }
+   button.wrong{
+       background-color: red;
+      color: white;
+   }
+ }
+ .flexLabels{
+   display: flex;
+   flex-wrap: nowrap;
+   justify-content: center;
+   margin: 20px;
+ }
+.langs{
+   border-radius: 5px;
+   padding: 5px;
+   margin: 4px;
+}
+.langs.lost{
+   opacity: 0.3;
+}
+.flexCols{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   margin: 20px;
+}
+.status{
+   height: 50px;
+.won{
+   background-color: green;
+   color: white;
+   width: 300px;
+   text-align: center;
+}
+.lost{
+   background-color: red;
+   width: 300px;
+   text-align: center;
+}
+.farewell{
+   background-color: red;
+   width: 300px;
+   text-align: center;
+}
+}
+
+.letter{
+   text-align: center;
+   border-bottom: 2px solid black;
+   width: 20px;
+   height: 20px;
+   padding: 5px 7px;
+   margin: 5px;
+   outline: 1px solid grey;
+}
+.letter.over{
+   background-color: red;
+}
+.newgame{
+   background-color: aqua;
+   width: 200px;
+   padding: 10px 20px ;
+   font-weight: 600;
+   color: grey;
+   border: 1px solid white;
+}
+
+/* .container{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+.keyboards{
+   display: flex;
+   justify-content: space-around;
+   width: 300px;
+   flex-wrap: wrap;
+   margin: 20px 0px;
+}
+.letter{
+   width: 30px;
+   height: 30px;
+   margin: 5px;
+   background-color: yellow;
+   font-weight: 600;
+   border-radius: 3px;
+}
+.letter.green{
+   background-color: green;
+   color: white;
+}
+.letter.red{
+   background-color: red;
+   color: white;
+}
+.words{
+   display: flex;
+}
+.current{
+   width: 20px;
+   height: 20px;
+   display: flex;
+   justify-content: center;
+   border: 1px solid black;
+   padding: 5px;
+   margin: 5px;
+}
+.current.redback{
+   background-color: red;
+   color: white;
+}
+.langs{
+   display: flex;
+   justify-content: space-evenly;
+   width: 350px;
+   flex-wrap: wrap;
+   margin: 20px 0;
+   .langspan{
+      margin: 3px;
+      padding: 3px;
+      border-radius: 5px;
+   }
+   .dull{
+      opacity: 0.3;
+   }
+} */
